@@ -45,6 +45,28 @@ To improve reasoning depth, iterative (looped) Transformer blocks were introduce
 
 The proposed modifications improved validation accuracy from **41.0% to 86.5%**, representing a **111% relative improvement** over a vanilla Transformer baseline.
 
+## Architecture Summary
+
+```text
+Sudoku Board
+    │
+    ▼
+Enhanced Positional Encoding
+    │
+    ▼
+Embedding Layer
+    │
+    ▼
+Iterative Transformer Blocks
+    │
+    ▼
+Masked Cell Prediction
+    │
+    ▼
+Refined Sudoku Solution
+```
+
+
 ## Technologies
 
 * Python
